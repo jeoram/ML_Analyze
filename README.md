@@ -19,6 +19,7 @@ ML_Analyze/
 
 **Goal:** Detect and segment objects (firefighters, fire, smoke) in images using pre-trained deep learning models.
 
+
 | Notebook | Description |
 |----------|-------------|
 | `Part1_Object_Detection.ipynb` | Object detection using YOLOv8 on a fire/firefighter dataset |
@@ -37,6 +38,7 @@ ML_Analyze/
 ## 🏠 Project 2 — Unsupervised Learning (Airbnb Price Analysis)
 
 **Goal:** Explore, model, and cluster Airbnb listings to uncover pricing patterns and listing types.
+Analysé plus de 10 000 annonces Airbnb et développé des modèles de Machine Learning non supervisé (clustering) pour segmenter les profils d’annonces et identifier les principaux facteurs associés aux niveaux de prix.
 
 | Notebook | Description |
 |----------|-------------|
